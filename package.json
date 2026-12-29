@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "fumadocs-core": "^16.20.6",
+    "fumadocs-core": "^17.0.8",
     "fumadocs-mdx": "^15.6.6",
     "fumadocs-ui": "^16.20.6",
     "lucide-react": "^1.96.0",
